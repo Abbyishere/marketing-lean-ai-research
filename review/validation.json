@@ -2,7 +2,7 @@
   "REVIEW_COMMENT_TH": "initial own-PDF baseline ไม่สร้าง highlight ปลอม; ยังไม่มี verified references/results",
   "version": "initial-2026-12-25",
   "previous_pdf": null,
-  "source_commit": "Pending repository creation; see publication receipt",
+  "source_commit": "b153e5ab137fa81d98d21e85631180dbd0ed9b80",
   "schema_keys": 16,
   "list_sizes": {
     "PRIMARY_RESEARCH_QUESTIONS": 5,
@@ -32,29 +32,33 @@
       "target": "journal",
       "pdf": "deliverables/own-research/versions/initial-2026-12-25/journal-clean.pdf",
       "pages": 3,
-      "sha256": "ff574410b3567386ff1e6a08217efe768ec3c67cc37a816cc052032f252f7524",
-      "bytes": 142839
+      "bytes": 142839,
+      "sha256": "ca70461249fb077d1518dfd64b9187aa40ef56733d805febb804995e24cd91d3",
+      "github_url": "https://github.com/Abbyishere/marketing-lean-ai-research/blob/main/deliverables/own-research/versions/initial-2026-12-25/journal-clean.pdf"
     },
     {
       "target": "ieee",
       "pdf": "deliverables/own-research/versions/initial-2026-12-25/ieee-clean.pdf",
       "pages": 2,
-      "sha256": "d9959d8e76293fc71d74e7b3592fd62af4aba9e2df52b38b9270a201d960cfcb",
-      "bytes": 203315
+      "bytes": 203315,
+      "sha256": "6add5b73eb7dfb7078b9835a4403880ee6baab7b7b71c7f8ddc51d4ae47b913a",
+      "github_url": "https://github.com/Abbyishere/marketing-lean-ai-research/blob/main/deliverables/own-research/versions/initial-2026-12-25/ieee-clean.pdf"
     },
     {
       "target": "elsevier",
       "pdf": "deliverables/own-research/versions/initial-2026-12-25/elsevier-clean.pdf",
       "pages": 4,
-      "sha256": "c8ff9460af67ded8c69c4c324ef8f62725d4d15e961b350a3d6290c5db3e9fcd",
-      "bytes": 141753
+      "bytes": 141753,
+      "sha256": "c132aac818ece27195fb10cb88acdf44e369ef7b466e1acd1a3bb956d4c685f3",
+      "github_url": "https://github.com/Abbyishere/marketing-lean-ai-research/blob/main/deliverables/own-research/versions/initial-2026-12-25/elsevier-clean.pdf"
     },
     {
       "target": "thesis",
       "pdf": "deliverables/own-research/versions/initial-2026-12-25/thesis-clean.pdf",
       "pages": 9,
-      "sha256": "c204640b3ccdc7cdc417acffa995a74fa5a7a77fd8c8bed1a299218c445834bb",
-      "bytes": 96118
+      "bytes": 96118,
+      "sha256": "7629b3184c134bd93f045de34afd82eb72313551c7228f8c78886c500b5da759",
+      "github_url": "https://github.com/Abbyishere/marketing-lean-ai-research/blob/main/deliverables/own-research/versions/initial-2026-12-25/thesis-clean.pdf"
     }
   ],
   "build_commands": [
@@ -66,5 +70,40 @@
   ],
   "references_verified": 0,
   "results_collected": 0,
-  "visual_inspection": "PASS: all 18 rendered PDF pages inspected; no clipping or overflow observed. Journal 1-3; IEEE 1-2; Elsevier 1-4; thesis PDF pages 1-9. No citations/tables/figures yet; English only, Thai rendering not exercised."
+  "visual_inspection": "PASS: all 18 rendered PDF pages inspected; no clipping or overflow observed. Journal 1-3; IEEE 1-2; Elsevier 1-4; thesis PDF pages 1-9. No citations/tables/figures yet; English only, Thai rendering not exercised.",
+  "rebuilt_from_source_commit": true,
+  "rebuilt_at": "2026-12-25T15:22:06.770702+00:00",
+  "render_validation": "All 18 rebuilt pages are pixel-identical at scale 1.4 to the visually inspected baseline pages.",
+  "source_input_hashes": {
+    "README.md": "61fca0476c105cc93a60735201ab473ab521391e0f7562a1b670c1966d271ce3",
+    "build.sh": "9bf8c49fc31387394b883f36dad6c3cf94f0dc0559c063b56127058d909c96ca",
+    "config-schema.json": "7ab761b12506dced8ab22546c4c83cb84bee9cf1996f875efe52711b815190f4",
+    "deliverables/own-research/article-shared/abstract.tex": "c711d600914fc7a1084fe7d39d9c433f1a814526020670b9defa4f3ff4cfbcae",
+    "deliverables/own-research/article-shared/body.tex": "dcaf1a0cf375d195e2e519868acfac54dfe70fdd94a886a10d97e1576a78d77f",
+    "deliverables/own-research/article-shared/discussion.tex": "d54f8f6c9e1f11122aee20fca496224557c6c849016c36dffd27c1cfd42439f4",
+    "deliverables/own-research/article-shared/framework.tex": "09c38c3b18b2548644fa523e8d8e848912e9884c236f5ecd0660e6f10fb17721",
+    "deliverables/own-research/article-shared/intro.tex": "eecab4b9bb5b47a159997cb86431a1f3bcee1ad94f1119e000dd9bc4c900ee08",
+    "deliverables/own-research/article-shared/keywords.tex": "cf0569825402ee5e9359a7c9f0af16b7a30a9ea518f28aae192c0422b5e0789f",
+    "deliverables/own-research/article-shared/literature.tex": "f84d2c9ff7cb8bd972212fa223049697d9bbf3bb4c2b0e62f7e5ea67b6eeb532",
+    "deliverables/own-research/article-shared/methods.tex": "e6868b8e39dfa57e9275a238d8943f7012e3b1b233a690a0e8c3765ee5ea9e9e",
+    "deliverables/own-research/article-shared/results.tex": "458cb146076082c256894ba63bd3c812538d6affe61949c532d39ee9b2eca63b",
+    "deliverables/own-research/build-elsevier.sh": "9cdb0d0ebebb598e016f060b588c0beca567bec9741d351465ad490ef7f51d55",
+    "deliverables/own-research/build-own.sh": "059e1b725629deb34dd0409a55301b197664dc3b1b2b44831d3d2d2e1091f45f",
+    "deliverables/own-research/elsevier/elsevier.tex": "59e75fa05d0a2f7f66947e83110b420a054f3c2627e1bb1c0982059cd3d02e3e",
+    "deliverables/own-research/metadata.tex": "c4a8b82c0b8015ead898e87ce0d923c327c1512092ababc24d4709bbd65c4ce8",
+    "deliverables/own-research/paper1/paper1.tex": "e58c9a407dee2882c37f3af5aaf1077bb9e61178f824c0c79348faf17d77e771",
+    "deliverables/own-research/thesis/thesis.tex": "42d9f987f17df7eda28878e726695066c4bb80fb0673b7365f0239e6b56ad41d",
+    "journal/chapter1-introduction.tex": "f6f43d4037e037a9287bb1420645b28ef7aa8043f2654df980417af6814dd979",
+    "journal/chapter1.tex": "ea1469ee69d840589c8d874c577c4abed7c403dc4dd5b5d998f57ee119ca844e",
+    "journal/chapter2.tex": "05d06a0cb612892b22bf570a0640792d59d8a3b9aeceb5bfc4d1acc5645a619d",
+    "journal/chapter3.tex": "fb099086bf86bee41bcfb45dea403ea1e44a27ce52cab13eb8abb3edee8465b7",
+    "journal/chapter4.tex": "ca1b77a17384c422063cfce2480beb592276a0c914cb0413737b2e3b69097184",
+    "journal/chapter5.tex": "29ce069c5c451c7fdcd8691b66d67f361442015a345f1601ec5509a974e56d8b",
+    "journal/chapter6.tex": "7ecd1401c7cd380cb7bcb298a03d378ad7158cc642b1904756f5b5c240830c23",
+    "journal/journal.tex": "a3e854b492333a3bc9038ad54efdedeb6965f892247eeb6ba9ca1e5af2a461df",
+    "journal/library.bib": "86b49b7546540a3c9aaee874c4e64902ece42bb94a141317ea044abd34b634f1",
+    "journal/project-config.tex": "7403df44d4d4863076f424ff505ff68f8f54324c0fa00fe653662a86fc8a9e11",
+    "journal/sync_readme_config.py": "289855fc44709292be6df2812d46c17b0711e2de8db1afd18c860b892f08680b",
+    "scripts/project.py": "ddb2afe8dd95aaaf061cae3166f848564b63267c92fd2ea538972769ed33f155"
+  }
 }
