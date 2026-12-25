@@ -23,9 +23,12 @@ node_modules/
 !deliverables/own-research/versions/**/*.pdf
 /literature/pdfs/**
 !/literature/pdfs/.gitkeep
+!/.log/
 /.log/*
 !/.log/research-log.md
 !/review/*.json
 
 # REVIEW COMMENT: exclude Elsevier compiler scratch files.
 *.spl
+
+# REVIEW COMMENT: เปิด parent .log เพื่อเก็บเฉพาะ substantive research-log.md; compiler logs ยังไม่เข้า Git
