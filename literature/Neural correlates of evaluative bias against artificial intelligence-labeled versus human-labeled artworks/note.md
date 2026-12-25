@@ -1,0 +1,17 @@
+# Literature Note: Zhang et al. (2025)
+
+- **APA 7 Reference:** Zhang, W., Xie, C., Jiang, L., Yang, L., Hu, Z., & Hao, N. (2025). Neural correlates of evaluative bias against artificial intelligence-labeled versus human-labeled artworks. *Social Cognitive and Affective Neuroscience*, *20*(1), nsaf071. https://doi.org/10.1093/scan/nsaf071
+- **Journal & Quartile:** *Social Cognitive and Affective Neuroscience* (ISSN `1749-5016; 1749-5024`) · SJR 2025 status logged in `ranking/quartile-checks.csv` (checked 2026-12-19; awaiting local `scimagojr 2025.csv` export confirmation per `AGENTS.md` §3.2).
+- **Evidence Level:** `[AB]` (Verified via PubMed Central `PMC12342175` & Oxford Academic indexed summary/abstract; supply full-text PDF in `literature/pdfs/` to upgrade to `[FT]` with exact page/table coordinates).
+- **Purpose & Research Question:** Investigates whether evaluative devaluation of AI-generated creative outputs stems solely from post-hoc conscious social preference or alters sub-second attentional and cortical hemodynamic processing when identical creative stimuli are labeled as AI-generated versus human-created.
+- **Theoretical Framing:** Algorithm aversion and neural aesthetic/creative valuation.
+- **Research Design:** Two pre-registered experimental studies ($N = 125$ total participants) utilizing objectively identical paintings experimentally manipulated by provenance label (*human-created* vs. *AI-generated*), combining simultaneous behavioral ratings, electroencephalography (`EEG`), and functional near-infrared spectroscopy (`fNIRS`).
+- **Constructs & Measures:** Provenance label manipulation (AI-labeled vs. human-labeled); generalized attitude toward AI; `EEG` `P300` amplitude and alpha-band power; `fNIRS` cortical activation in the right angular gyrus (`rAG`) and functional connectivity between the inferior frontal gyrus (`IFG`) and `rAG`.
+- **Verified Findings (Abstract / PMC Summary Scope):**
+  1. Behaviorally, participants rated identical artworks significantly lower when labeled as AI-generated, amplified among individuals holding negative generalized AI attitudes.
+  2. `EEG` showed significantly higher `P300` amplitudes and distinct alpha-band power modulation under human-labeled versus AI-labeled conditions, indicating attenuated attentional allocation and motivational valuation for AI-labeled stimuli.
+  3. `fNIRS` revealed heightened right angular gyrus (`rAG`) activation and stronger `IFG–rAG` functional connectivity during evaluation of human-labeled stimuli relative to AI-labeled stimuli.
+- **Claimed Contribution:** Demonstrates neurobiologically that provenance labeling of creative outputs modulates both early electrophysiological attention (`P300`) and higher-order fronto-parietal semantic/emotional connectivity (`IFG–rAG`).
+- **Limitations & Boundary Conditions:** Examines non-commercial fine-art paintings rather than persuasive commercial advertisements with explicit purchase/click incentives or varied appeal framings (agentic vs. communal).
+- **Critique:** Provides direct multimodal (`EEG + fNIRS`) proof of provenance-induced neural attenuation, but leaves unmodeled how commercial persuasion motives, perceptual reward optimization, and human–AI co-creative disclosures interact to predict downstream ad conversion.
+- **Relevance to `TTNV` Project:** Primary empirical `2025` neurobiological anchor for `Mentalizing & Communicative Resonance (M)` (`IFG–rAG` connectivity) and `Ventral/Attentional Valuation` (`P300`) attenuation under `AI Provenance Disclosure (DSC)`.

@@ -1,13 +1,7 @@
-# REVIEW COMMENT: only own versioned PDFs are publishable; keep credentials/reference/build artifacts local.
+# macOS
 .DS_Store
-.env
-.env.*
-!.env.example
-*.pem
-*.key
-__pycache__/
-*.pyc
-node_modules/
+
+# LaTeX build output
 *.aux
 *.bbl
 *.blg
@@ -19,16 +13,16 @@ node_modules/
 *.toc
 *.lof
 *.lot
-*.pdf
-!deliverables/own-research/versions/**/*.pdf
-/literature/pdfs/**
-!/literature/pdfs/.gitkeep
-!/.log/
-/.log/*
-!/.log/research-log.md
-!/review/*.json
+/journal/*.pdf
 
-# REVIEW COMMENT: exclude Elsevier compiler scratch files.
-*.spl
+# Copyrighted source documents
+/literature/**/*.pdf
 
-# REVIEW COMMENT: เปิด parent .log เพื่อเก็บเฉพาะ substantive research-log.md; compiler logs ยังไม่เข้า Git
+# Local credentials and caches
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+__pycache__/
+*.pyc

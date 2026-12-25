@@ -245,4 +245,3 @@ Per **[`AGENTS.md` (§6.5.1)](AGENTS.md)**, pre-2022 foundational classics are c
 | **[`CONSOLE.md`](CONSOLE.md)** | Substantive journal detail & theoretical rationalization log (zero compiler/operational noise) |
 | **[`.log/research-log.md`](.log/research-log.md)** | Dated substantive research session log |
 | **[`irb/AI_USE_LOG.md`](irb/AI_USE_LOG.md)** | ICMJE/COPE-compliant AI assistance log for target journal disclosure |
-

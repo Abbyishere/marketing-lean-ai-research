@@ -1,16 +1,92 @@
-% REVIEW COMMENT: new master scaffold, separate from original Journal master.
-\documentclass[11pt]{article}
+% =============================================================================
+% Master Q1 Information Systems / NeuroIS Manuscript (Elsevier Submission 101)
+% Single uniform Times Roman font | 1-inch margins on all sides | Justified body
+% =============================================================================
+\documentclass[11pt,a4paper]{article}
+
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage{lmodern,microtype,xurl}
-\usepackage[hidelinks]{hyperref}
-\setlength{\emergencystretch}{2em}
-\usepackage[margin=1in]{geometry}
-\usepackage[authoryear]{natbib}
+\usepackage{newtxtext,newtxmath}          % Single uniform font family (Times Roman)
+\usepackage[margin=1in]{geometry}         % Strictly 1-inch margins on all sides throughout
+\usepackage{microtype}                    % Typographic expansion & protrusion
+\usepackage{setspace}                     % Consistent line spacing
+\usepackage{ragged2e}                     % Full left-and-right justification (\justifying)
+\usepackage{booktabs}                     % Publication-grade tables
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage[authoryear,round]{natbib}     % Author-Year citations: (Surname, Year)
+\usepackage{url}
+\usepackage[hidelinks,hypertexnames=false]{hyperref}
+
+% Auto-synced project metadata from README.md §0
 \input{project-config}
+
+% Elsevier Submission 101 References Formatting:
+% Top of a new page, centered "References" heading, left-aligned entries
+\renewcommand\bibsection{%
+  \clearpage
+  \begin{center}
+    {\Large\bfseries References\par}
+    \vspace{1.2em}
+  \end{center}%
+}
+\renewcommand\bibfont{\raggedright}
+
 \begin{document}
-\title{\ManuscriptTitle}\author{\ManuscriptAuthors}\date{Initial version: 25 December 2026}\maketitle
-\begin{abstract}\input{../deliverables/own-research/article-shared/abstract}\end{abstract}
-\input{chapter1}\input{chapter2}\input{chapter3}\input{chapter4}\input{chapter5}\input{chapter6}
-\ifHasReferences\bibliographystyle{plainnat}\bibliography{library}\fi
+
+% =============================================================================
+% TITLE PAGE (Title strictly in upper half, centered, Title Case)
+% =============================================================================
+\begin{titlepage}
+\begin{center}
+    \vspace*{1.8cm}
+    {\LARGE\bfseries \ManuscriptTitle\par}
+    \vspace{2.8cm}
+    {\Large\bfseries \ManuscriptAuthors\par}
+    \vspace{0.8cm}
+    {\large Information Systems and Technology Management Research Group\par}
+    {\normalsize Mahidol University\par}
+    \vfill
+    {\normalsize\textbf{Theoretical Framework:} \TheoryName\par}
+    \vspace{0.4cm}
+    {\small\textbf{Target Q1 Information Systems Outlets:} \TargetJournalsList\par}
+    \vspace{0.4cm}
+    {\small Manuscript Working Draft --- \today\par}
+    \vspace*{1.0cm}
+\end{center}
+\end{titlepage}
+
+% =============================================================================
+% ABSTRACT PAGE (Self-contained, 150-250 words, 0 citations, 0 acronyms)
+% =============================================================================
+\clearpage
+\begin{center}
+    {\Large\bfseries Abstract\par}
+\end{center}
+\vspace{0.6em}
+\begin{spacing}{1.15}
+\justifying
+\noindent Generative artificial intelligence has shifted digital marketing from algorithmic placement of human-authored messages to autonomous synthesis of persuasive visual and audiovisual advertisements. Yet empirical studies report conflicting outcomes: synthetic advertisements frequently match or exceed human-created campaigns in visual engagement when authorship remains undisclosed, whereas production disclosures often trigger quality discounting and diminished emotional persuasion. Prevailing behavioral research relies primarily on post-exposure self-report questionnaires that treat consumer persuasion as a unitary conscious judgment, leaving sub-second neurocognitive dynamics unobserved. Grounded in cognitive neuroscience and information systems scholarship, this study develops the Theory of Tri-Network Neural Valuation in Generative Artificial Intelligence Advertising. The theory proposes that synthetic persuasive artifacts simultaneously stimulate bottom-up cortical reward valuation while remaining vulnerable to conflict-triggered salience switching, which recruits top-down prefrontal executive discounting and attenuates temporoparietal social-mentalizing resonance once synthetic provenance becomes salient. Furthermore, reward valuation and social-mentalizing resonance are theorized as non-compensatory necessary bottlenecks for behavioral conversion under communal appeals, whereas human-directed co-creative framing restores mentalizing coupling. A multimodal laboratory design combining simultaneous electroencephalography, functional near-infrared spectroscopy, eye tracking, and incentivized choice, paired with partial least squares structural equation modeling and necessary condition analysis, establishes a falsifiable foundation for human-centric transparency interface design.
+
+\vspace{1.2em}
+\noindent\textbf{Keywords:} Neuro-information systems, generative artificial intelligence advertising, large-scale brain networks, electroencephalography, functional near-infrared spectroscopy, artificial intelligence provenance disclosure, necessary condition analysis.
+\end{spacing}
+
+% =============================================================================
+% MAIN BODY (Begins on a new page, 1-inch margins, fully justified)
+% =============================================================================
+\clearpage
+\onehalfspacing
+\justifying
+\setlength{\parindent}{1.5em}
+\setlength{\parskip}{0pt}
+
+\input{chapter1-introduction}
+
+% =============================================================================
+% REFERENCES (Starts at top of new page, centered heading, left-aligned list)
+% =============================================================================
+\bibliographystyle{elsarticle-harv}
+\bibliography{library}
+
 \end{document}

@@ -1,10 +1,89 @@
 ---
 name: q1-manuscript-redteam
-description: Review manuscript claims and venue fit.
+description: >-
+  Specialized workflow for Q1 academic manuscript engineering, IMRaD section drafting,
+  journal scope matching, Literature Synthesis Matrix, Discussion rival explanations,
+  Reviewer-2 Red-Team simulation (3 Major + 5 Minor critiques), and Point-by-Point
+  Response Letters using academic prompt codes. Use when drafting, auditing, or
+  red-teaming journal manuscripts or spawning a Reviewer-2 / Editor subagent.
 ---
 
-# Neutral workflow guide
+# Q1 Manuscript Engineering & Reviewer-2 Red-Team Skill
 
-Use the configured target venues; do not assume a quartile or field. Check claim-to-evidence alignment, counterevidence, methods, limitations and submission requirements. Record comments in review/ and changes in CHANGELOG.md.
+Distilled from **Section C (Slides 28–34)** of `skill/ResearchPrompt.pdf` (*Prompt Codes for Academic Excellence*, Prof. Somkiat Wattanasirichaigoon, M.D.) and integrated with `AGENTS.md` L99 Q1 standards.
 
-New generic replacement; original institutional skill text is not included.
+## When to Use This Skill (or Spawn as a Subagent)
+> **6-Chapter Report Guardrail & Preemptive Pass Principle:**
+> - **Holistic Red-Team Report:** The full manuscript-wide Reviewer-2 simulation report (`manuscript-redteam.html` / `review-<date>.tex`) is unlocked **ONLY when all 6 chapters (Chapters 1 to 6) are 100% drafted** and when explicitly requested by the user. NEVER run or generate holistic red-team reports during intermediate drafting.
+> - **Section-Level Consultative Loop:** During active chapter drafting, maintain ONLY a targeted, modular Red-Team consultation loop for the specific section or chapter currently being worked on.
+> - **Preemptive Pass Principle (ปรับให้ผ่านในตัวเล่มทันทีโดยไม่ต้องเตรียมการตอบผ่าน defend แทน):** Proactively harden, bound, and rewrite the manuscript text directly within the `.tex` files so that the paper satisfies Q1 criteria and passes peer review on its own merits, completely eliminating the need to prepare defensive rebuttals, excuses, or post-hoc defense arguments.
+
+Activate this skill—or instruct a subagent to follow it—whenever performing:
+1. Target journal selection & predatory journal screening (Slide 28)
+2. IMRaD section drafting or structural auditing (Slide 29)
+3. Literature Synthesis Matrix construction from verified PDFs/notes (Slide 30)
+4. Discussion rival explanations, severity-ranked limitations, and future research directions (Slide 31)
+5. Title, Structured Abstract, ACM CCS / Thesaurus Keywords, and Editor Cover Letter generation (Slide 32)
+6. Section-Level Red-Team Consultation with Preemptive In-Text Hardening (Slide 33)
+7. Holistic 6-Chapter Harsh Reviewer-2 Simulation (`3 Major + 5 Minor`) (Slide 33 — once all 6 chapters are complete)
+8. ICMJE / COPE AI Disclosure verification (Slide 34)
+
+---
+
+## Workflow 1: Target Journal Fit & Predatory Audit (Slide 28)
+**Prompt Code Formula:** `/role Senior Journal Editor — Compare Abstract against Aims & Scope of 3–5 Candidate Journals /table /verify`
+
+1. Verify every candidate journal in `ranking/quartile-checks.csv` (and `ranking/scimagojr 2025.csv`).
+2. Screen out predatory/hijacked journals using **Think. Check. Submit.** criteria:
+   - Flag frequent unsolicited spam invitations, abnormally fast guaranteed publication promises, or URLs/ISSNs missing from official Scopus/SJR records.
+3. Output a comparison `/table`:
+   - `Journal Title & ISSN | SJR 2025 Score & Q1 Category | Aims & Scope Fit with Manuscript | Typical Review Time & APC | Verdict (Reach / Realistic / Fallback)`
+
+---
+
+## Workflow 2: IMRaD Section-Specific Code Execution (Slide 29)
+
+Apply the dedicated Prompt Code pair to each manuscript section:
+
+| Manuscript Section | Mandatory Prompt Codes | Execution Rules |
+| :--- | :--- | :--- |
+| **1. Introduction** | `FIRSTPRINCIPLES + /skeptic` | Deconstruct the phenomenon from first principles; problematize the underlying assumption of prior literature (Alvesson & Sandberg, 2011) rather than claiming "no one studied X in context Y." |
+| **2. Literature Review** | `/role Senior IS Researcher + /table + cite-or-flag` | Execute [`literature-review-synthesizer`](../literature_review_synthesizer/SKILL.md), the single source of truth for the **Literature Synthesis Matrix** (`Study (Year) \| Key Variables/Focus \| Methodology & Sample \| Main Findings \| Limitations/Gaps`), source admission rules, and typed gaps. Use only verified sources; synthesize top 3 cross-study trends. Never write author-by-author laundry lists. |
+| **3. Methods** | `/verify + /step-by-step` | Ensure 100% replicability. Every Research Question and Hypothesis must map explicitly to sampling strata, measurement items, and statistical tests (e.g. SEM, measurement invariance, MGA, CMB, endogeneity). |
+| **4. Results** | `/table + /constraints` | Report exact test statistics, effect sizes ($f^2$), confidence intervals, and out-of-sample metrics (`PLSpredict`). Strictly forbid over-interpreting beyond the empirical data. |
+| **5. Discussion & Limitations** | `/steelman + /devil + REDTEAM + ALT4` | Compare findings against the strongest version of rival theories (`/steelman`); propose **3 alternative explanations** (`/devil`); list **5 limitations ranked by severity** (`REDTEAM`); propose **4 concrete future research directions** (`ALT4`). |
+
+---
+
+## Workflow 3: Title, Abstract, Keywords & Cover Letter (Slide 32)
+
+1. **Title (`ALT4`):** Propose **4 distinct manuscript titles** (e.g., Phenomenon-led, Theory-led, Paradox-led, Method-led) with a 1-sentence rationale for each and recommend the strongest one.
+2. **Abstract (`/trim + /punch`):** Write a structured Q1 abstract (*Background/Problem $\rightarrow$ Objective/Theory $\rightarrow$ Method $\rightarrow$ Findings/Contribution*) strictly within the target journal's word limit (typically 150–250 words), with zero filler.
+3. **Keywords (`/table`):** Map 5–7 keywords against standard disciplinary taxonomies (e.g., ACM Computing Classification System [CCS] or AIS/Scopus controlled vocabulary).
+4. **Cover Letter (`/ghost + /punch`):** Draft a 1-page Cover Letter to the Editor-in-Chief highlighting: (a) why the study's theoretical contribution fits the journal's readership right now, (b) methodological rigor, and (c) originality and ethics compliance—free of AI clichés.
+
+---
+
+## Workflow 4: Reviewer-2 Red-Team Protocol & Preemptive Hardening (Slide 33)
+
+### Mode A: Section-Level Consultative Loop & Preemptive Hardening (Active during Chapter Drafting)
+- **Role:** `Q1 Section Adversary & Methodological Stress-Tester` (`/role Strict Q1 Reviewer 2 + /brutal + /blindspots`)
+- **Execution Scope:** Runs modular, targeted reviews exclusively on the specific section or chapter currently being drafted (e.g., assessing problematization in Ch 1, synthesis logic in Ch 2, mathematical proofs in Ch 3, econometric identification in Ch 4, statistical reporting in Ch 5, or boundary conditions in Ch 6).
+- **Preemptive Pass Principle (ปรับให้ผ่านในตัวเล่มทันทีโดยไม่ต้องเตรียมการตอบผ่าน defend แทน):**  
+  Every vulnerability, unstated assumption, or potential reviewer objection raised by the Red Team is immediately resolved by **rewriting and hardening the manuscript text directly within the `.tex` source files**. Weave in necessary theoretical boundaries, econometric robustness tests, and explicit definitions so the manuscript is self-justifying and passes review criteria on its own merits, completely eliminating the need to prepare defensive rebuttals, excuses, or post-hoc defense arguments.
+
+### Mode B: Holistic 6-Chapter Reviewer-2 Simulation Report (Unlocked ONLY when all 6 chapters are complete — On-Demand Only)
+- **6-Chapter Prerequisite:** The holistic, manuscript-wide simulation report is **strictly barred during intermediate drafting**. It is triggered **ONLY once all 6 chapters (Chapters 1 to 6) are 100% complete**, and on explicit user command.
+- **Report Structure:** Audits the complete manuscript across three independent lenses (*Editor*, *Reviewer 1 [Theory]*, *Reviewer 2 [Methods]*) and delivers `journal/review-<date>.tex` (or `manuscript-redteam.html` if explicitly requested):
+  - **Desk-Reject Risk Rating:** `High` / `Medium` / `Low` with top 5 reasons.
+  - **3 Major Critiques (Major Revisions / Fatal Threats):** Deep theoretical, construct-validity, identification, or endogeneity flaws.
+  - **5 Minor Critiques:** Operationalization clarity, boundary conditions, table formatting, citation currency, or prose precision, ranked by `impact × effort` (`PARETO`).
+
+### Mode C: External Journal Peer-Review Response Letter (For real external journal revise-and-resubmit only)
+- When formal external reviewer comments are received from an actual Q1 journal, construct a structured Response Table following the **Thank $\rightarrow$ Answer Directly $\rightarrow$ Pinpoint Exact Line/Page Revised** rule (`Reviewer Comment # | Summary of Critique | Author Response (Concede or Rebut with Evidence) | Exact Manuscript Modification`). Concede valid points, rebut with verified evidence, and never promise an analysis that was not run.
+
+---
+
+## Workflow 5: Ethical AI Disclosure Statement (Slide 34)
+Verify that `irb/AI_USE_LOG.md` is up to date strictly adhering to the **Substantive Research Logging Standard (`AGENTS.md` §2.11)** (recording exclusively substantive research and writing assistance; strictly excluding operational workspace chores, file renaming, or HTML review formatting) and generate the journal-compliant disclosure statement (per ICMJE / COPE / Elsevier / Taylor & Francis guidelines):
+> *"During the preparation of this work, the author(s) used [AI Tool / Model] in order to assist with literature organization, LaTeX formatting, and language refinement. After using this tool/service, the author(s) reviewed and edited the content as needed and take full responsibility for the content of the publication."*

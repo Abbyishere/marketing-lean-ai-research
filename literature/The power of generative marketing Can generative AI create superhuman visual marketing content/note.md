@@ -1,0 +1,14 @@
+# Literature Note: Hartmann, Exner, & Domdey (2025)
+
+- **APA 7 Reference:** Hartmann, J., Exner, Y., & Domdey, S. (2025). The power of generative marketing: Can generative AI create superhuman visual marketing content? *International Journal of Research in Marketing*, *42*(1), 13–31. https://doi.org/10.1016/j.ijresmar.2024.09.002
+- **Journal & Quartile:** *International Journal of Research in Marketing* (ISSN `0167-8116; 1873-8001`) · SJR 2025 status logged in `ranking/quartile-checks.csv` (checked 2026-12-19; awaiting local `scimagojr 2025.csv` export confirmation).
+- **Evidence Level:** `[AB]` (Verified via publisher/RePEc metadata and study summary; supply full-text PDF in `literature/pdfs/` to upgrade to `[FT]`).
+- **Purpose & Research Question:** Tests whether leading text-to-image generative AI models can match or surpass human-created commercial marketing imagery across perceptual quality evaluations and live digital advertising click-through performance.
+- **Theoretical Framing:** Generative marketing, visual persuasion, and human-versus-algorithmic creative performance.
+- **Research Design:** Three multi-method studies benchmarking 7 text-to-image models (including DALL-E 3, Midjourney v6, Adobe Firefly 2, Google Imagen 2): Study 1 (>254,400 human ratings comparing synthetic images against 2,400 real human-made marketing images); Study 2 (controlled brief comparison against commissioned freelance human designers); Study 3 (live Meta field advertising experiment exceeding 173,000 impressions).
+- **Constructs & Measures:** Perceived visual quality, realism, aesthetics, and field click-through rate (`CTR`).
+- **Verified Findings (Abstract / Summary Scope):** State-of-the-art generative AI models match or exceed human-created marketing imagery in perceived quality, realism, and aesthetics, and AI-generated banner ads achieved up to 50% higher click-through rates (`CTR`) than professional stock photography in the live digital campaign.
+- **Claimed Contribution:** Establishes large-scale experimental and field evidence that generative AI visual ads can outperform human creative benchmarks on immediate engagement metrics.
+- **Limitations & Boundary Conditions:** Measures behavioral `CTR` and explicit ratings without neurophysiological observation of how provenance disclosure or long-term trust gating alters subcortical/cortical valuation.
+- **Critique:** Anchors one side of the generative AI advertising paradox (high perceptual appeal and click engagement when undisclosed), highlighting why neural decoupling must be examined when AI authorship becomes salient.
+- **Relevance to `TTNV` Project:** Core `2025` empirical anchor demonstrating high bottom-up `Algorithmic Perceptual Fluency (FLU)` driving behavioral click engagement in generative AI advertising.

@@ -1,7 +1,5 @@
-# Current setup tasks
-<!-- REVIEW COMMENT: สรุปงานรอบนี้และ blocker ที่ตรวจจริง -->
-- [x] Create a separate 16-key Marketing + Lean + AI/customer journey/value configuration.
-- [x] Reuse neutral structure and reset research-specific content and evidence registers.
-- [x] Validate parser/sync and compile/visually inspect all four own draft formats.
-- [x] Install the separate sibling folder and initialize its own local Git repository.
-- [x] Create and verify the separate private GitHub repository, source commit and versioned own PDFs; all four PDF downloads and 70 file hashes checked.
+# Current Execution Tasks
+
+- [x] Prepare source-code exclusions and inspect files for upload.
+- [x] Create private GitHub repository Abbyishere/journal.
+- [x] Upload 49 source files and verify remote file integrity against local files.
