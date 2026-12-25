@@ -1,0 +1,15 @@
+% REVIEW COMMENT: IEEE wrapper; internal paper1 path is retained for workflow compatibility.
+\documentclass[journal]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,xurl}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\input{../metadata}
+\begin{document}
+\title{\ProjectTitle}\author{\ProjectAuthors}\maketitle
+\begin{center}\small Initial research starter; no data collected. Authorship and venue pending.\end{center}
+\begin{abstract}\input{../article-shared/abstract}\end{abstract}
+\input{../article-shared/body}
+\ifHasReferences\bibliographystyle{IEEEtran}\bibliography{../../../journal/library}\fi
+\end{document}

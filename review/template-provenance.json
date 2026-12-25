@@ -1,0 +1,19 @@
+{
+  "IEEEtran": {
+    "version": "1.8b",
+    "date": "2015-08-26",
+    "source": "Installed TeX Live class; https://www.michaelshell.org/tex/ieeetran/",
+    "bundled": false
+  },
+  "elsarticle": {
+    "version": "3.5",
+    "date": "2026-01-09",
+    "source": "Installed TeX Live class; official Elsevier elsarticle package",
+    "bundled": false
+  },
+  "thesis": {
+    "class": "standard report",
+    "institutional_compliance": "unverified"
+  },
+  "bibliography": "Empty registry; style compliance pending selected venue"
+}

@@ -1,0 +1,31 @@
+# REVIEW COMMENT: only own versioned PDFs are publishable; keep credentials/reference/build artifacts local.
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+__pycache__/
+*.pyc
+node_modules/
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.pdf
+!deliverables/own-research/versions/**/*.pdf
+/literature/pdfs/**
+!/literature/pdfs/.gitkeep
+/.log/*
+!/.log/research-log.md
+!/review/*.json
+
+# REVIEW COMMENT: exclude Elsevier compiler scratch files.
+*.spl

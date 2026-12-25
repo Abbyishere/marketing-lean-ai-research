@@ -1,0 +1,18 @@
+{
+  "AUTHORS": "scalar",
+  "AUTHOR_TH": "scalar",
+  "THEORY_NAME": "scalar",
+  "CORE_FUNCTIONAL_LAW": "scalar",
+  "RESEARCH_TOPIC": "scalar",
+  "RESEARCH_TOPIC_TH": "scalar",
+  "CHAPTER_AND_SCOPE_FREEZE": "scalar",
+  "CHAPTER_SCOPE_ARRANGEMENT": "scalar",
+  "EMPIRICAL_LABORATORY_SETTING": "scalar",
+  "CORE_PARADIGM_STANCE": "scalar",
+  "CENTRAL_RESEARCH_PROBLEM": "scalar",
+  "CARDINAL_PRINCIPLE": "scalar",
+  "PRIMARY_RESEARCH_QUESTIONS": "list",
+  "TARGET_JOURNALS": "list",
+  "THAI_REVIEW_COPY": "list",
+  "LOGGING_STANDARD": "scalar"
+}

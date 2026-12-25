@@ -1,0 +1,16 @@
+% REVIEW COMMENT: new master scaffold, separate from original Journal master.
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,xurl}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\usepackage[margin=1in]{geometry}
+\usepackage[authoryear]{natbib}
+\input{project-config}
+\begin{document}
+\title{\ManuscriptTitle}\author{\ManuscriptAuthors}\date{Initial version: 25 December 2026}\maketitle
+\begin{abstract}\input{../deliverables/own-research/article-shared/abstract}\end{abstract}
+\input{chapter1}\input{chapter2}\input{chapter3}\input{chapter4}\input{chapter5}\input{chapter6}
+\ifHasReferences\bibliographystyle{plainnat}\bibliography{library}\fi
+\end{document}

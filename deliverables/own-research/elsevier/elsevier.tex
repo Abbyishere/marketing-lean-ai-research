@@ -1,0 +1,19 @@
+% REVIEW COMMENT: official installed elsarticle wrapper; same shared content, no selected venue.
+\documentclass[preprint,12pt,authoryear]{elsarticle}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,xurl}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\input{../metadata}
+\begin{document}
+\begin{frontmatter}
+\title{\ProjectTitle\tnoteref{status}}
+\tnotetext[status]{Initial research starter. No data collected; authorship and venue pending.}
+\author{\ProjectAuthors}
+\begin{abstract}\input{../article-shared/abstract}\end{abstract}
+\begin{keyword}\input{../article-shared/keywords}\end{keyword}
+\end{frontmatter}
+\input{../article-shared/body}
+\ifHasReferences\bibliographystyle{elsarticle-harv}\bibliography{../../../journal/library}\fi
+\end{document}

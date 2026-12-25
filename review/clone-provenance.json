@@ -1,0 +1,35 @@
+{
+  "review_comment_th": "selective structure clone; original scientific corpus and Git history stay in their own projects",
+  "created_utc": "2026-12-25T14:56:12.996351+00:00",
+  "origin_structure": "/Users/obab/Workspace/Journal",
+  "neutral_structure_source": "/Users/obab/Workspace/Journal-Friend-Marketing-Lean-AI",
+  "new_scope": "Marketing / AI and Lean for customer journey and customer value",
+  "schema_keys": [
+    "AUTHORS",
+    "AUTHOR_TH",
+    "THEORY_NAME",
+    "CORE_FUNCTIONAL_LAW",
+    "RESEARCH_TOPIC",
+    "RESEARCH_TOPIC_TH",
+    "CHAPTER_AND_SCOPE_FREEZE",
+    "CHAPTER_SCOPE_ARRANGEMENT",
+    "EMPIRICAL_LABORATORY_SETTING",
+    "CORE_PARADIGM_STANCE",
+    "CENTRAL_RESEARCH_PROBLEM",
+    "CARDINAL_PRINCIPLE",
+    "PRIMARY_RESEARCH_QUESTIONS",
+    "TARGET_JOURNALS",
+    "THAI_REVIEW_COPY",
+    "LOGGING_STANDARD"
+  ],
+  "verified_references": 0,
+  "empirical_results": 0,
+  "author_status": "pending confirmation",
+  "copied_generic_skill_files": [
+    ".agents/skills/q1-manuscript-redteam/SKILL.md",
+    ".agents/skills/research_background_writer/SKILL.md",
+    ".agents/skills/academic-prompt-codes/SKILL.md",
+    ".agents/skills/elsevier_format/SKILL.md",
+    ".agents/skills/literature_review_synthesizer/SKILL.md"
+  ]
+}
