@@ -34,7 +34,7 @@
       "pages": 3,
       "bytes": 142839,
       "sha256": "ca70461249fb077d1518dfd64b9187aa40ef56733d805febb804995e24cd91d3",
-      "github_url": "https://github.com/Abbyishere/marketing-lean-ai-research/blob/main/deliverables/own-research/versions/initial-2026-12-25/journal-clean.pdf"
+      "github_url": "https://github.com/Abbyishere/marketing-lean-ai-research/blob/e4106f330d33128f3301422cda67df53e088d65f/deliverables/own-research/versions/initial-2026-12-25/journal-clean.pdf"
     },
     {
       "target": "ieee",
@@ -42,7 +42,7 @@
       "pages": 2,
       "bytes": 203315,
       "sha256": "6add5b73eb7dfb7078b9835a4403880ee6baab7b7b71c7f8ddc51d4ae47b913a",
-      "github_url": "https://github.com/Abbyishere/marketing-lean-ai-research/blob/main/deliverables/own-research/versions/initial-2026-12-25/ieee-clean.pdf"
+      "github_url": "https://github.com/Abbyishere/marketing-lean-ai-research/blob/e4106f330d33128f3301422cda67df53e088d65f/deliverables/own-research/versions/initial-2026-12-25/ieee-clean.pdf"
     },
     {
       "target": "elsevier",
@@ -50,7 +50,7 @@
       "pages": 4,
       "bytes": 141753,
       "sha256": "c132aac818ece27195fb10cb88acdf44e369ef7b466e1acd1a3bb956d4c685f3",
-      "github_url": "https://github.com/Abbyishere/marketing-lean-ai-research/blob/main/deliverables/own-research/versions/initial-2026-12-25/elsevier-clean.pdf"
+      "github_url": "https://github.com/Abbyishere/marketing-lean-ai-research/blob/e4106f330d33128f3301422cda67df53e088d65f/deliverables/own-research/versions/initial-2026-12-25/elsevier-clean.pdf"
     },
     {
       "target": "thesis",
@@ -58,7 +58,7 @@
       "pages": 9,
       "bytes": 96118,
       "sha256": "7629b3184c134bd93f045de34afd82eb72313551c7228f8c78886c500b5da759",
-      "github_url": "https://github.com/Abbyishere/marketing-lean-ai-research/blob/main/deliverables/own-research/versions/initial-2026-12-25/thesis-clean.pdf"
+      "github_url": "https://github.com/Abbyishere/marketing-lean-ai-research/blob/e4106f330d33128f3301422cda67df53e088d65f/deliverables/own-research/versions/initial-2026-12-25/thesis-clean.pdf"
     }
   ],
   "build_commands": [
@@ -105,5 +105,7 @@
     "journal/project-config.tex": "7403df44d4d4863076f424ff505ff68f8f54324c0fa00fe653662a86fc8a9e11",
     "journal/sync_readme_config.py": "289855fc44709292be6df2812d46c17b0711e2de8db1afd18c860b892f08680b",
     "scripts/project.py": "ddb2afe8dd95aaaf061cae3166f848564b63267c92fd2ea538972769ed33f155"
-  }
+  },
+  "artifact_commit": "e4106f330d33128f3301422cda67df53e088d65f",
+  "remote_download_verification": "PASS: all 4 own PDFs downloaded through authenticated GitHub access, reopened and SHA256 matched the local build; 70 remote files and modes matched reviewed allowlist."
 }

@@ -1,0 +1,17 @@
+{
+  "REVIEW_COMMENT_TH": "บันทึกผลตรวจ GitHub จริงของ initial version; ไม่มี previous PDF จึงไม่มี fake highlight",
+  "version": "initial-2026-12-25",
+  "verified_at": "2026-12-25T15:24:26.120181+00:00",
+  "repository": "https://github.com/Abbyishere/marketing-lean-ai-research",
+  "visibility": "private",
+  "source_commit": "b153e5ab137fa81d98d21e85631180dbd0ed9b80",
+  "artifact_commit": "e4106f330d33128f3301422cda67df53e088d65f",
+  "reviewed_remote_files": 70,
+  "own_pdf_downloads_verified": 4,
+  "rendered_pages_checked": 18,
+  "pdf_validation": "All downloaded SHA256 hashes and page counts match the rebuilt/visually inspected PDFs.",
+  "initial_baseline": "No previous PDF; baseline metadata replaces highlight diff.",
+  "research_status": "Starter proposal; 0 verified references and 0 collected results. Authorship, institution and venue pending.",
+  "native_git_authentication": "Not configured; used authorized GitHub connector. No credentials copied or stored.",
+  "original_project_unchanged": true
+}

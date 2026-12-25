@@ -4,4 +4,4 @@
 - [x] Reuse neutral structure and reset research-specific content and evidence registers.
 - [x] Validate parser/sync and compile/visually inspect all four own draft formats.
 - [x] Install the separate sibling folder and initialize its own local Git repository.
-- [ ] Create and verify the separate private GitHub repository; private repository and source commit verified; versioned own PDFs and final local synchronization pending.
+- [x] Create and verify the separate private GitHub repository, source commit and versioned own PDFs; all four PDF downloads and 70 file hashes checked.
